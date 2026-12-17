@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-25T02:33:59.294912+00:00",
+  "runId": "51710160051",
+  "updated": 6,
+  "total": 10,
+  "quoteRows": 49,
+  "settlements": 13,
+  "failed": 4,
+  "sources": {
+    "piraeus": {
+      "status": "updated",
+      "rows": 34,
+      "source": "https://www.piraeusbank.ua/ua/home/kursy-valyut",
+      "settlements": [
+        "Івано-Франківськ",
+        "Ірпінь",
+        "Вінниця",
+        "Дніпро",
+        "Житомир",
+        "Київ",
+        "Львів",
+        "Одеса",
+        "Харків",
+        "Хмельницький",
+        "Черкаси",
+        "Шпола"
+      ]
+    },
+    "poltava": {
+      "status": "error",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "source": "https://poltavabank.com/"
+    },
+    "accord": {
+      "status": "updated",
+      "rows": 3,
+      "source": "https://accordbank.com.ua/ua/retail/currency-exchange/?tab=crossrates_tab",
+      "settlements": [
+        "Київ"
+      ]
+    },
+    "mtb": {
+      "status": "updated",
+      "rows": 3,
+      "source": "https://mtb.ua/currency",
+      "settlements": [
+        "Одеса"
+      ]
+    },
+    "polikom": {
+      "status": "updated",
+      "rows": 3,
+      "source": "https://www.policombank.com/kurs-valjut",
+      "settlements": [
+        "Чернігів"
+      ]
+    },
+    "radabank": {
+      "status": "error",
+      "reason": "robots.txt HTTP 403; source skipped",
+      "source": "https://www.radabank.com.ua/"
+    },
+    "kredo": {
+      "status": "updated",
+      "rows": 3,
+      "source": "https://kredobank.com.ua/info/kursy-valyut/commercial",
+      "settlements": [
+        "Львів"
+      ]
+    },
+    "clearing": {
+      "status": "updated",
+      "rows": 3,
+      "source": "https://clhs.com.ua/ua/kursi-valyut",
+      "settlements": [
+        "Київ"
+      ]
+    },
+    "bizbank": {
+      "status": "error",
+      "reason": "robots.txt HTTP 403; source skipped",
+      "source": "https://www.bisbank.com.ua/kurs-valyut/"
+    },
+    "unex": {
+      "status": "error",
+      "source": "https://unexbank.ua/privatnim-osobam/kursi-valyut",
+      "rows": 0,
+      "settlements": [],
+      "cityErrors": {
+        "source": "robots.txt HTTP 403"
+      },
+      "reason": "robots.txt HTTP 403"
+    }
+  }
+}

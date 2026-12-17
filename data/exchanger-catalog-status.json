@@ -1,0 +1,164 @@
+{
+  "checkedAt": "2026-12-25T02:26:22.439Z",
+  "runId": "51708800688",
+  "scope": "Public first-page exchanger listings; not full coverage",
+  "sources": {
+    "https://minfin.com.ua/ua/currency/auction/exchanger/usd/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3377,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс долара США в обмінниках ᐈ Обмін долара США в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/eur/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3310,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс євро в обмінниках ᐈ Обмін євро в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/pln/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 3153,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс польського злотого в обмінниках ᐈ Обмін польського злотого в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/gbp/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2926,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс англійського фунта стерлінгів в обмінниках ᐈ Обмін англійського фунта стерлінгів в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/chf/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2903,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс швейцарського франка в обмінниках ᐈ Обмін швейцарського франка в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/cad/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2901,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс канадського долара в обмінниках ᐈ Обмін канадського долара в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/aud/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2911,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс австралійського долара в обмінниках ᐈ Обмін австралійського долара в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/czk/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3098,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс чеської крони в обмінниках ᐈ Обмін чеської крони в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/jpy/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 3087,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 2,
+      "pageTitle": "Курс японської єни в обмінниках ᐈ Обмін японської єни в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/sek/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3080,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс шведської крони в обмінниках ᐈ Обмін шведської крони в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/nok/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3113,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс норвезької крони в обмінниках ᐈ Обмін норвезької крони в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/dkk/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3114,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс датської крони в обмінниках ᐈ Обмін датської крони в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/huf/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2898,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс угорського форінта в обмінниках ᐈ Обмін угорського форінта в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/ron/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2903,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс нового румунського лея в обмінниках ᐈ Обмін нового румунського лея в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/mdl/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2892,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс молдовського лея в обмінниках ᐈ Обмін молдовського лея в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/cny/buy/all/": {
+      "status": "updated",
+      "rows": 3,
+      "textLength": 3103,
+      "accountMarkers": 3,
+      "exchangerLabels": 3,
+      "streetMarkers": 3,
+      "pageTitle": "Курс юаня женьміньбі в обмінниках ᐈ Обмін юаня женьміньбі в Україні"
+    },
+    "https://minfin.com.ua/ua/currency/auction/exchanger/try/buy/all/": {
+      "status": "updated",
+      "rows": 2,
+      "textLength": 2890,
+      "accountMarkers": 2,
+      "exchangerLabels": 2,
+      "streetMarkers": 2,
+      "pageTitle": "Курс нової турецької ліри в обмінниках ᐈ Обмін нової турецької ліри в Україні"
+    }
+  },
+  "updated": 17,
+  "total": 17,
+  "discovered": 41,
+  "saved": 31
+}

@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2026-12-25T02:36:11.141Z",
+  "source": "raiffeisen.ua",
+  "via": "reserve-render",
+  "rateType": "cash",
+  "sourceUrl": "https://raiffeisen.ua/currency",
+  "data": {
+    "USD": {
+      "buy": 44.8,
+      "sell": 45.27
+    },
+    "EUR": {
+      "buy": 47.7,
+      "sell": 48.38
+    },
+    "PLN": {
+      "buy": 10.2,
+      "sell": 11.2
+    },
+    "GBP": {
+      "buy": 55,
+      "sell": 58.9
+    }
+  },
+  "parserVia": "html"
+}
